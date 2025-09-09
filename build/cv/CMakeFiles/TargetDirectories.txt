@@ -1,0 +1,11 @@
+/home/hello/ros2_ws/build/cv/CMakeFiles/uninstall.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/cv_uninstall.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/cv_node.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/face_detection_node.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/test.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/edit_cache.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/rebuild_cache.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/list_install_components.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/install.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/install/local.dir
+/home/hello/ros2_ws/build/cv/CMakeFiles/install/strip.dir

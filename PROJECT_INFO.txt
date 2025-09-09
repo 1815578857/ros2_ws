@@ -1,0 +1,28 @@
+ROS2项目信息
+=============
+
+项目名称: ros2_ws_project
+打包时间: 2025年 09月 09日 星期二 09:05:25 CST
+ROS2版本: 未知
+Ubuntu版本: Ubuntu 22.04.5 LTS
+内核版本: 6.8.0-65-generic
+
+包含的包:
+- cv: OpenCV图像处理包
+- ssr: Python机器人控制包  
+- ssr_cpp: C++机器人控制包
+- wpr_simulation2: 机器人仿真包
+
+构建说明:
+1. 确保已安装ROS2和相关依赖
+2. 进入项目目录: cd ros2_ws_project_20250909_090524
+3. 编译项目: colcon build
+4. 设置环境: source install/setup.bash
+5. 运行仿真: ros2 launch wpr_simulation2 wpr1_single_face.launch
+
+依赖包:
+- rclcpp, rclpy: ROS2核心库
+- std_msgs, geometry_msgs, sensor_msgs: 消息类型
+- cv_bridge, opencv2: 图像处理
+- gazebo_ros: 仿真环境
+- controller_manager, hardware_interface: 硬件控制

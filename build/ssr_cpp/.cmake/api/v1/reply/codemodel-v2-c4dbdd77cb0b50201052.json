@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-21b717d2e3bdcc9d5b64.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ssr_cpp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "chao_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chao_node-Release-229ca654fb76461a4df1.json",
+					"name" : "chao_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_controller-Release-0173913e681facbd9a56.json",
+					"name" : "robot_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_robot_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_robot_controller-Release-ebc10881a2f1f3342121.json",
+					"name" : "simple_robot_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ssr_cpp_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ssr_cpp_uninstall-Release-c9d1812eb8e6d53f81c4.json",
+					"name" : "ssr_cpp_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ssr_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ssr_node-Release-185e57e741356ae7c3c1.json",
+					"name" : "ssr_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-a414d33fe1e44f4169c1.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hello/ros2_ws/build/ssr_cpp",
+		"source" : "/home/hello/ros2_ws/src/ssr_cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

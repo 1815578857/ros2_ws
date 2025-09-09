@@ -1,0 +1,33 @@
+ROS2项目依赖清单
+================
+
+系统依赖:
+- Ubuntu 20.04+ (推荐)
+- ROS2 Humble (推荐)
+- Gazebo仿真环境
+- OpenCV开发库
+
+Python依赖:
+- rclpy
+- std_msgs
+- 其他Python包见各package.xml
+
+C++依赖:
+- rclcpp
+- std_msgs
+- geometry_msgs
+- sensor_msgs
+- cv_bridge
+- OpenCV
+- gazebo_ros
+- controller_manager
+- hardware_interface
+- pluginlib
+
+安装命令:
+sudo apt update
+sudo apt install ros-humble-desktop
+sudo apt install ros-humble-gazebo-ros-pkgs
+sudo apt install ros-humble-cv-bridge
+sudo apt install libopencv-dev
+sudo apt install python3-opencv

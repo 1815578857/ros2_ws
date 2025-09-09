@@ -1,0 +1,4 @@
+source;share/cv/local_setup.bash
+source;share/cv/local_setup.dsv
+source;share/cv/local_setup.sh
+source;share/cv/local_setup.zsh

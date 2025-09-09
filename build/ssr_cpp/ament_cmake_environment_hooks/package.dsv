@@ -1,0 +1,4 @@
+source;share/ssr_cpp/local_setup.bash
+source;share/ssr_cpp/local_setup.dsv
+source;share/ssr_cpp/local_setup.sh
+source;share/ssr_cpp/local_setup.zsh
